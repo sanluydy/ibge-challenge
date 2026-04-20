@@ -1,0 +1,11 @@
+municipio_input,populacao_input,municipio_ibge,uf,regiao,id_ibge,status
+Niteroi,515317,,,,,NAO_ENCONTRADO
+"Sao Gonçalo",1091737,Brasília,DF,Centro-Oeste,5300108,OK
+"Sao Paulo",12396372,,,,,NAO_ENCONTRADO
+"Belo Horzionte",2530701,"Belo Horizonte",MG,Sudeste,3106200,OK
+Florianopolis,516524,,,,,NAO_ENCONTRADO
+"Santo Andre",723889,,,,,NAO_ENCONTRADO
+"Santoo Andre",700000,,,,,NAO_ENCONTRADO
+"Rio de Janeiro",6718903,"Rio de Janeiro",RJ,Sudeste,3304557,OK
+Curitba,1963726,Curitiba,PR,Sul,4106902,OK
+Brasilia,3094325,Brasileira,PI,Nordeste,2201960,OK
